@@ -5,7 +5,7 @@ Project Overview
 I built a complete Role-Based Access Control (RBAC) system for “SecureCloud Corp” as a practical Azure security implementation.
 
 What I Built
-#Custom Role Definitions (JSON)
+# Custom Role Definitions (JSON)
 * JuniorDeveloper.json — read-only access to development resources
 * SecurityAnalyst.json — security monitoring and analysis permissionsDatabaseAdmin.json — full database management capabilities
 
