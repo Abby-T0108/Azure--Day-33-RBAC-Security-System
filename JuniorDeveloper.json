@@ -1,0 +1,27 @@
+{
+  "Name": "Junior Developer - SecureCloud Corp",
+  "Id": null,
+  "IsCustom": true,
+  "Description": "Can read and contribute to development resources but cannot delete critical resources",
+  "Actions": [
+    "Microsoft.Resources/*/read",
+    "Microsoft.Web/sites/read",
+    "Microsoft.Web/sites/config/read",
+    "Microsoft.Web/sites/slots/read",
+    "Microsoft.Storage/storageAccounts/listkeys/action",
+    "Microsoft.Storage/storageAccounts/read",
+    "Microsoft.Compute/virtualMachines/read",
+    "Microsoft.Network/*/read"
+  ],
+  "NotActions": [
+    "Microsoft.Resources/*/delete",
+    "Microsoft.Compute/virtualMachines/delete",
+    "Microsoft.Web/sites/delete",
+    "Microsoft.Storage/storageAccounts/delete"
+  ],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/subscriptions/fa36f013-e1eb-442d-b0b7-d7f4e0ad0fd4"
+  ]
+}

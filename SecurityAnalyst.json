@@ -1,0 +1,28 @@
+{
+  "Name": "Security Analyst - SecureCloud Corp",
+  "Id": null,
+  "IsCustom": true,
+  "Description": "Can view security reports and logs but cannot modify security configurations",
+  "Actions": [
+    "Microsoft.Security/*/read",
+    "Microsoft.OperationalInsights/workspaces/analytics/query/action",
+    "Microsoft.OperationalInsights/workspaces/read",
+    "Microsoft.Resources/*/read",
+    "Microsoft.Authorization/*/read",
+    "Microsoft.Network/networkSecurityGroups/read",
+    "Microsoft.KeyVault/vaults/read"
+  ],
+  "NotActions": [
+    "Microsoft.Security/*/write",
+    "Microsoft.Security/*/delete",
+    "Microsoft.Authorization/roleAssignments/*",
+    "Microsoft.KeyVault/vaults/delete"
+  ],
+  "DataActions": [
+    "Microsoft.KeyVault/vaults/secrets/getSecret/action"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/subscriptions/fa36f013-e1eb-442d-b0b7-d7f4e0ad0fd4"
+  ]
+}

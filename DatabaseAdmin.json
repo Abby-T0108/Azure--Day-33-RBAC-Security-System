@@ -1,0 +1,23 @@
+{
+  "Name": "Database Admin - SecureCloud Corp",
+  "Id": null,
+  "IsCustom": true,
+  "Description": "Full access to database resources but limited access to other services",
+  "Actions": [
+    "Microsoft.Sql/*",
+    "Microsoft.Storage/storageAccounts/read",
+    "Microsoft.Storage/storageAccounts/listkeys/action",
+    "Microsoft.Resources/*/read",
+    "Microsoft.Network/virtualNetworks/read",
+    "Microsoft.Network/virtualNetworks/subnets/read"
+  ],
+  "NotActions": [
+    "Microsoft.Compute/*",
+    "Microsoft.Web/*"
+  ],
+  "DataActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/subscriptions/fa36f013-e1eb-442d-b0b7-d7f4e0ad0fd4"
+  ]
+}
